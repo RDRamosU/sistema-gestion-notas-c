@@ -53,6 +53,19 @@ Durante el desarrollo se trabajó con:
 - Interfaz gráfica
 - Reportes exportables
 
+## Enfoque del proyecto
+
+Este proyecto fue desarrollado como ejercicio de fundamentos
+de programación y posteriormente mejorado mediante pruebas,
+depuración y validación funcional.
+
+Las mejoras incluyeron:
+
+- Corrección del cálculo de promedios.
+- Validación de usuarios duplicados.
+- Validación de estudiantes duplicados.
+- Revisión y prueba de integral del funcionamiento del sistema.
+
 ## Autor
 
 Rubén Darío Ramos Ulate
